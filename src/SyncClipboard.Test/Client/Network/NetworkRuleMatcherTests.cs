@@ -6,7 +6,7 @@ using SyncClipboard.Core.Models.UserConfigs;
 using SyncClipboard.Core.RemoteServer;
 using SyncClipboard.Core.Utilities.Network;
 
-namespace SyncClipboard.Test;
+namespace SyncClipboard.Test.Client.Network;
 
 [TestClass]
 public class NetworkRuleMatcherTests
